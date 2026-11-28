@@ -1,0 +1,6 @@
+# Bibliothèques utilisées par les notebooks (Google Colab)
+# scikit-learn doit rester à cette version pour pouvoir charger modele.joblib
+scikit-learn==1.6.1
+pandas
+joblib
+matplotlib
